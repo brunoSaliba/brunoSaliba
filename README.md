@@ -8,14 +8,7 @@
   <p>
     Olá, me chamo <strong>Bruno Saliba</strong>.
   </p>
-  <p>
-    Graduando em Sistemas de informação na Universidade Anhembi Morumbi,
-    trabalho na área de programação há mais de 3 anos, atualmente trabalho com C# e Python, em projetos de processamentos de imagens georeferenciadas,
-    utilizando GDAL, QGis e outras ferramentas.
-  </p>
-  <p>
-    Tenho <strong>MUITA VONTADE</strong> de aprender e conhecer tecnologias e coisas novas.
-  </p>
+
   <div align="center">
     <h1>
       Redes Sociais
