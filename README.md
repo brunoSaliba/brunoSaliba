@@ -1,21 +1,15 @@
-<div>
-  <h1>
-    Bem vindo ao meu GitHub 👋
-  </h1>
-  <h3>
-     🚧 Em construção 🚧
-  </h3> 
-  <p>
-    Olá, me chamo <strong>Bruno Saliba</strong>.
-  </p>
+### Olá, sou o Bruno 👋
 
-  <div align="center">
-    <h1>
-      Redes Sociais
-    </h1>
-<div style="display: flex">
-  <a href="https://www.instagram.com/brunosaliba_/" style="margin-right: 5px;"><img style="width: 35px; height: 35px;" src="https://cdn-icons-png.flaticon.com/512/1409/1409946.png"/></a>
-  <a href="https://www.linkedin.com/in/bruno-saliba/" style="margin-right: 5px;"><img style="width: 35px; height: 35px;" src="https://cdn-icons-png.flaticon.com/512/174/174857.png"/></a>
-</div>
-    </div>
-</div>
+Desenvolvedor **Backend .NET** com cerca de 6 anos de experiência em sistemas corporativos: APIs REST, integrações, SQL Server/Oracle e performance.
+
+**Stack:** C# · .NET · ASP.NET Core · Entity Framework Core · Dapper · SQL Server · PostgreSQL · Docker · GitHub Actions · Azure · Python (FastAPI)
+
+**Interesses atuais:** IA aplicada ao backend (LLMs, RAG, agentes) e desenvolvimento assistido por IA com governança.
+
+**Destaques**
+
+- [ai-project-template](https://github.com/brunoSaliba/ai-project-template): protocolo de governança para projetos desenvolvidos com agentes de IA (gates humanos, threat modeling, OWASP ASVS, validação no CI)
+- [FarmsJose](https://github.com/brunoSaliba/FarmsJose): sistema de gestão offline-first e multi-tenant (FastAPI, PostgreSQL, React/TypeScript)
+- [CalculoVigas](https://github.com/brunoSaliba/CalculoVigas): MVP com testes, Docker e deploy automatizado via GitHub Actions + GHCR
+
+🔗 [LinkedIn](https://www.linkedin.com/in/bruno-saliba/)
